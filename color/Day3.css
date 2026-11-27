@@ -1,0 +1,55 @@
+
+/*1.color name*/
+
+.class1{
+    color:blue
+}
+
+/*2.HEX Color*/
+
+.class2{
+    color: #ffccdf;
+}
+
+
+/*3.RGB color*/
+/*color:rgb(red,green,blue)*/
+.class3{
+    color: rgb(255,34,56);
+}
+
+/*4.RGBA Color*/
+
+em{
+    background-color: rgba(45,187,90,.1);
+}
+
+/*5.HSL Color*/
+
+strong{
+    color: hsl(120,100%,50%);
+}
+
+div{
+    width: 100%;
+    height: 100px;
+    background-color: aqua;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTD7-g4K-7a6MHwe01n42xLiNQMVGkiGmTpmunfwmWpOg&s=10 );
+    
+    /*repeat image*/
+    background-repeat:repeat-x;
+
+    /*cover: Covers the complete area.
+    contain: Shows the complete image.
+    auto: Uses original image dimensions.: */
+    background-size: auto;
+
+    /*top, bottom, left, and right*/
+    background-position: bottom;
+
+    /*scrool ,fixed*/
+    background-attachment: scroll;
+
+    /*7. background shorthand*/
+    background:orange url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTD7-g4K-7a6MHwe01n42xLiNQMVGkiGmTpmunfwmWpOg&s=10") center/cover ;
+}
