@@ -1,0 +1,42 @@
+/*selectors*/
+
+/* Universal selector */
+*{
+    margin: 0;
+    padding: 0;
+    background-color: rgb(245, 237, 237);
+}
+
+/* Element selector */
+h1{
+    color:#ff25bd;
+    background-color: lightgray;
+}
+/* ID selector */
+#heading2{
+    color:#43a810;
+}
+
+/* Class selector */
+.heading3{
+    background-color: #ff25b5;
+    font-size: 20px;
+}
+
+/* Grouping selector */
+h4,h5,h6{
+    color: #cf1003;
+    background-color: lightgray;
+    background-size: cover;
+}
+
+/* Descendant selector */
+div  p{
+    color: #1d17cf;
+}
+
+/* Child selector */
+div >h1{
+    color: #3cae08;
+    background-color: rgb(3, 68, 133);
+}
