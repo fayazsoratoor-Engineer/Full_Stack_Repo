@@ -1,4 +1,48 @@
 h1{
     color: blue;
     background-color: lightgray;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    margin: 20px;
+    border: 2px solid black;
+   cursor: pointer;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #ff7e5f, #feb47b);
+    justify-content: center;
+    text-align: center;
+    text-decoration: underline;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-style: italic;
+}
+
+p{
+    font-size: 16px;
+    font-family: arial, sans-serif;
+    text-decoration: underline;
+    text-transform: capitalize;
+    line-height: 2.5;
+    letter-spacing: 2px;
+    background-color: gray;
+    color: white;
+    text-align: center;
+    text-decoration: underline;
+    margin: 20px;
+    padding: 10px;
+    border: 8px solid black;
+
+}
+
+.behavior{
+    height: 200px;
+    width: 200px;
+    background-color: lightblue;
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTD7-g4K-7a6MHwe01n42xLiNQMVGkiGmTpmunfwmWpOg&s=10');
+    background-size:cover;
+    background-repeat: reapeat;
+    background-position: center;
+    margin: 20px;
+    padding: 10px;
+
 }
