@@ -1,5 +1,5 @@
 a=4
-b=5
+b=4
 console.log(a+b);
 console.log(a++);
 console.log(++a);
@@ -20,3 +20,5 @@ console.log("Remainder:", a % b);
 marks=60
 marks+=23
 console.log(marks);
+console.log(10==="10");
+console.log(10!=="10");
