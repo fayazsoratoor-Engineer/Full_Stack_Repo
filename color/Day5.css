@@ -1,0 +1,12 @@
+.parent{
+    font-size: 500px;
+    width: 200px;
+    height: 200px;
+    background-color: orange;
+}
+
+.child{
+    font-size: 2em;
+
+    background-color: rgb(9, 146, 146);
+}
