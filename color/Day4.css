@@ -1,0 +1,82 @@
+#main-heading{
+    /* Changes the font style. */
+    font-family: Arial, Helvetica, sans-serif;
+
+    /* Changes the size of text. */
+    font-size: 50px;
+
+    /* Controls the thickness of text. */
+    /*Common values:normal,bold,lighter,100 to 900  */
+    font-weight: bolder;
+}
+
+h1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+
+    /* Changes the style of text. */
+   /* commaon values: normal,italic,oblique */
+    font-style: italic;
+ 
+}
+
+.student{
+    /* 5. line-height
+    Controls the space between lines. */
+    line-height: 4;
+
+    /* 6. letter-spacing
+    Controls the space between letters. */
+    letter-spacing: 52px;
+
+
+}
+
+.edu{
+    /* 7. word-spacing
+    Controls the space between words. */
+    word-spacing: 10px;
+}
+
+.hello{
+   
+    /* 1. text-align
+    Controls text alignment. */
+    /* common Values : left,right,center,justify */
+    text-align:center ;
+
+    /* 2. text-decoration
+    Adds or removes decoration from text. */
+    /* Commim values : underline,overline,Line-through,none */
+    text-decoration:line-through;
+
+    /* 3. text-transform
+    change the capitalization of text. */
+    /* Common Values: upppercase,lowercase,capitalize,none */
+    text-transform: lowercase;
+
+}
+
+.book{
+
+    /* 4. text-indent
+    Adds space at the beginning of the first line. */
+    text-indent: 100px;
+
+    /* 5. text-shadow
+    Adds a shadow to text. */
+    text-shadow: 2px 2px 2px green;
+
+    /* 6. white-space
+    contorl how spaces and line breaks are handled. */
+    white-space:nowrap;
+}
+
+.text{
+
+    /*6. white-space
+    Controls how spaces and line breaks are handled.  */
+    /* Commaon Values:noraml,nowrap,pre,pre-wrap,pre-line */
+    white-space: wrap;
+    width: 150px;
+    border: 2px solid blue;
+}
