@@ -7,9 +7,7 @@
     height: 200px;
     background-color: aqua;
 
-    position:relative;
-    left: 50%;
-    top: 100px;
+    
 }
 p{
     background-color: bisque;
@@ -19,4 +17,5 @@ p{
     left: 50%;
     top: 50%;
     transform: translate(-50%,-50%);
+
 }
