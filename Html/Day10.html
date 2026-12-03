@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Student Registration</title>
+</head>
+<link rel="stylesheet" href="../color/Day10.css">
+<body>
+
+    <h1>Student Registration Form</h1>
+
+    <form>
+
+        <label>Full Name:</label>
+        <input type="text" name="fullname" required>
+
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" name="email" required>
+
+        <br><br>
+
+        <label>Gender:</label>
+
+        <input type="radio" name="gender" value="Male">
+        Male
+
+        <input type="radio" name="gender" value="Female">
+        Female
+
+        <br><br>
+
+        <label>Select Skills:</label>
+
+        <br>
+
+        <input type="checkbox" name="skills" value="HTML">
+        HTML
+
+        <input type="checkbox" name="skills" value="CSS">
+        CSS
+
+        <input type="checkbox" name="skills" value="JavaScript">
+        JavaScript
+
+        <input type="checkbox" name="skills" value="Python">
+        Python
+
+        <br><br>
+
+        <label>Department:</label>
+
+        <select name="department">
+
+            <option value="">Select Department</option>
+
+            <option value="CSE">CSE</option>
+
+            <option value="ECE">ECE</option>
+
+            <option value="ME">Mechanical</option>
+
+        </select>
+
+        <br><br>
+
+        <label>Address:</label>
+
+        <br>
+
+        <textarea rows="5" cols="30"
+        name="address"
+        placeholder="Enter your address"></textarea>
+
+        <br><br>
+
+        <button type="submit">Register</button>
+
+        <button type="reset">Clear</button>
+
+    </form>
+    <div class="box1">Box 1</div>
+<div class="box2">Box 2</div>
+
+</body>
+
+</html>
