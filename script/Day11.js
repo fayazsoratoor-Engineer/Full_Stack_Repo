@@ -19,9 +19,9 @@ while (j <= 10) {
 
 console.log(sum);
 
-let k = 1;
+let k = 20;
 
 do {
     console.log(k);
-    k++;
-} while (k <= 5);
+    k--;
+} while (k>=1);
