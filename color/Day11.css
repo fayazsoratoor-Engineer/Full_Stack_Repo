@@ -1,0 +1,23 @@
+.box {
+    width: 200px;
+    height: 100px;
+    background-color: lightblue;
+    overflow:visible;
+}
+
+.box2{
+
+    text-align: center;
+    width: 200px;
+    height: 100px;
+    background-color: lightgreen;
+    overflow:clip;
+    visibility:hidden ;
+}
+
+.box3{
+    width:200px;
+    height:100px;
+    background-color: lightcoral;
+    overflow:auto;
+}
