@@ -1,0 +1,110 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <legend>Student INformation</legend>
+        <fieldset>
+            
+        <labeln for="username"> User name</label><br>
+    <input   type="text" id="username" name="username" placeholder="enter name like Fayaz" value="" required width="">
+
+    <button type="submit" >Submit</button>
+    </fieldset>
+</form>
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+</head>
+
+<body>
+
+    <h1>College Registration Form</h1>
+
+    <form>
+
+        <fieldset>
+
+            <legend>Personal Information</legend>
+
+            <label for="name">Full Name:</label>
+            <input type="text"
+                   id="name"
+                   name="fullname"
+                   required>
+
+            <br><br>
+
+            <label for="email">Email:</label>
+            <input type="email"
+                   id="email"
+                   name="email"
+                   required>
+
+            <br><br>
+
+            <label for="dob">Date of Birth:</label>
+            <input type="date"
+                   id="dob"
+                   name="dob">
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+
+            <legend>Academic Information</legend>
+
+            <label for="department">Department:</label>
+
+            <select id="department" name="department">
+
+                <option value="">Select Department</option>
+                <option value="CSE">CSE</option>
+                <option value="ECE">ECE</option>
+                <option value="ME">Mechanical</option>
+
+            </select>
+
+            <br><br>
+
+            <label>Gender:</label>
+
+            <input type="radio"
+                   id="male"
+                   name="gender"
+                   value="Male">
+
+            <label for="male">Male</label>
+
+            <input type="radio"
+                   id="female"
+                   name="gender"
+                   value="Female">
+
+            <label for="female">Female</label>
+
+        </fieldset>
+
+        <br>
+
+        <button type="submit">Register</button>
+
+        <button type="reset">Clear</button>
+
+        <button type="button">Normal Button</button>
+
+    </form>
+
+</body>
+</html>
