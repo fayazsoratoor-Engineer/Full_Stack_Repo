@@ -1,0 +1,22 @@
+.container {
+    display: flex;
+    /* flex-direction: row;
+    justify-content:space-evenly; */
+    align-items: center;
+    height: 200px;
+}
+.box{
+    width: 100px;
+    height: 100px;
+}
+
+.b1{
+background-color: blue;
+}
+
+.b2{
+background-color:sienna;
+}
+.b3{
+background-color: rgb(211, 43, 136);
+}
