@@ -16,3 +16,7 @@ fruites.shift()
 console.log(fruites);
 console.log(fruites.includes("banana"));
 console.log(fruites.indexOf("apple"));
+
+let student = ["Fayaz", 22, true, "CSE"];
+
+console.log(student);
