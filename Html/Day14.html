@@ -12,6 +12,87 @@
     <label>Select Date:</label>
 
 <input type="date" min="2026-01-01" max="2026-12-31">
+<label>Select Your City:</label>
+
+<input list="cities" name="city">
+
+<datalist id="cities">
+    <option value="Hubballi">
+    <option value="Dharwad">
+    <option value="Bengaluru">
+    <option value="Mysuru">
+</datalist>
+
+
+    <h1>Student Registration Form</h1>
+
+    <form>
+
+        <label>Full Name:</label>
+
+        <input type="text"
+               name="fullname"
+               minlength="3"
+               maxlength="30"
+               required>
+
+        <br><br>
+
+        <label>Email:</label>
+
+        <input type="email"
+               name="email"
+               required>
+
+        <br><br>
+
+        <label>Password:</label>
+
+        <input type="password"
+               name="password"
+               minlength="8"
+               required>
+
+        <br><br>
+
+        <label>Age:</label>
+
+        <input type="number"
+               name="age"
+               min="18"
+               max="60"
+               required>
+
+        <br><br>
+
+        <label>Mobile Number:</label>
+
+        <input type="text"
+               name="mobile"
+               pattern="[0-9]{10}"
+               title="Enter exactly 10 digits"
+               required>
+
+        <br><br>
+
+        <label>City:</label>
+
+        <input list="cities" name="city">
+
+        <datalist id="cities">
+            <option value="Hubballi">
+            <option value="Dharwad">
+            <option value="Bengaluru">
+            <option value="Mysuru">
+        </datalist>
+
+        <br><br>
+
+        <button type="submit">Register</button>
+
+        <button type="reset">Clear</button>
+
+    </form>
 </body>
 
 </html>
