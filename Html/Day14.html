@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Day14</title>
+    <link rel="stylesheet" href="../color/Day14.css">
 </head>
 <body>
     <label for="username">Username:</label>
@@ -93,6 +94,26 @@
         <button type="reset">Clear</button>
 
     </form>
+    <form oninput="result.value =
+Number(a.value) + Number(b.value)">
+
+    <input type="number" id="a" value="10">
+
+    +
+
+    <input type="number" id="b" value="20">
+
+    =
+
+    <output name="result">30</output>
+
+</form>
+<div class="container">
+<div class="box1"></div>
+<div class="box2"></div>
+<div class="box1"></div>
+<div class="box2"></div>
+</div>
     <script src="../script/Day15.js"></script>
 </body>
 
