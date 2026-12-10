@@ -7,3 +7,9 @@ print(dicts)
 print(dicts["name"])
 for i,j in dicts.items():
     print(i,j)
+
+i=1
+while True:
+   if  i<3:
+    print(i)
+    i+=1
