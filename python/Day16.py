@@ -4,3 +4,4 @@ dicts={
     "class":"5th sem"
 }
 print(dicts)
+print(dicts["name"])
