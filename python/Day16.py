@@ -13,3 +13,7 @@ while True:
    if  i<3:
     print(i)
     i+=1
+
+
+for map in range(2):
+   print(map)
