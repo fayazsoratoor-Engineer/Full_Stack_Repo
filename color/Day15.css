@@ -1,4 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+}
 .container{
     width: 100%;
-    background-color: antiquewhite;
+    background-color: rgb(15, 218, 66);
+    display: flex;
+    padding: 10px;
+    gap:10px;
+
+
+}
+.Box{
+    height: 200px;
+    width: 100px;
+    border-radius: 10px;
+    
+
+}
+.first{
+    background-color: pink;
+}
+.second{
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+    
+}
+
+.child{
+    height: 140px;
+    background-color: red;
+    border-radius:10px ;
+    
 }
