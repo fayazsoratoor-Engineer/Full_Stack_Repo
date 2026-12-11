@@ -6,7 +6,7 @@
     font-size: 30px;
 }
 
-body{
+/* body{
     background-color: black;
 }
 .container{
@@ -32,13 +32,23 @@ body{
 }
 .four{
     background-color: rgb(172, 77, 42);
-}
+} */
 
 .chess{
+    margin: 20px;
+    padding: 20px;
     width: 800px;
     height: 800px;
     display: grid;
     grid-template-columns: repeat(8,1fr);
     grid-template-rows: repeat(8,1fr);
     background-color: aqua;
+}
+
+.white{
+    background-color: white;
+}
+
+.brown{
+    background-color: brown;
 }
