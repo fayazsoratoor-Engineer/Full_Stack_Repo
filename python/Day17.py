@@ -34,3 +34,12 @@ print(sqr)
 numbers = [1, 2, 3, 4, 5, 6, 7]
 odd=list(filter(lambda x:x%2!=0,numbers))
 print(odd)
+
+
+marks = [45, 70, 85, 30, 90]
+marks60=list(filter(lambda x:x>60,marks))
+print(marks60)
+
+prices = [100, 200, 300]
+add=list(map(lambda x:x+10,prices))
+print(add)
