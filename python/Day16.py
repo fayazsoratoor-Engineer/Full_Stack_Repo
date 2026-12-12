@@ -1,19 +1,35 @@
-dicts={
-    "name":"fayaz",
-    "age":21,
-    "class":"5th sem"
-}
-print(dicts)
-print(dicts["name"])
-for i,j in dicts.items():
-    print(i,j)
+def greet(name="fayaz"):
+    return "Hello "+name
 
-i=1
-while True:
-   if  i<3:
-    print(i)
-    i+=1
+print(greet())
+# 7. Types of Function Arguments
+# A. Positional Arguments
+# B. Keyword Arguments
+# C. Default Arguments
+# D. Variable Length Arguments (*args)
+
+def resume(name,age):
+    print("name",name)
+    print("age",age)
+resume(age=23,name="Fyaaz")
 
 
-for map in range(2):
-   print(map)
+def sums(*num):
+    return sum(num)
+
+print(sums(10,20,30,40))
+
+
+# Local and Global Variables
+def display():
+    name = "Fayaz"
+    print(name)
+
+display()
+#global
+name = "Fayaz"
+
+def display():
+    print(name)
+
+display()
