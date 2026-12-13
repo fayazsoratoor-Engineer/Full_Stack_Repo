@@ -51,3 +51,17 @@ let students= {
 let newStudent = { ...student };
 
 console.log(newStudent);
+
+
+let student2 = {
+    name: "Fayaz",
+    age: 22,
+    city: "Hubballi"
+};
+
+let updatedStudent = {
+    ...student,
+    city: "Yaraguppi"
+};
+
+console.log(updatedStudent);
