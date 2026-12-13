@@ -19,3 +19,35 @@ console.log(d);
 console.log(b);
 
 console.log(numbers);
+// Array ನಲ್ಲಿ Position ಮುಖ್ಯ.
+
+// Object ನಲ್ಲಿ Property Name ಮುಖ್ಯ.
+let student = {
+    name: "Fayaz",
+    age: 22,
+    branch: "CSE"
+};
+
+let { name, branch } = student;
+
+console.log(name);
+// console.log(age);
+console.log(branch);
+
+
+let numbers1 = [10, 20, 30];
+
+let numbers2 = [...numbers1, ...numbers];
+
+console.log(numbers2);
+
+
+
+let students= {
+    name: "Fayaz",
+    age: 22
+};
+
+let newStudent = { ...student };
+
+console.log(newStudent);
