@@ -28,11 +28,11 @@ let student = {
     branch: "CSE"
 };
 
-let { name, branch } = student;
+// let { name, branch } = student;
 
-console.log(name);
-// console.log(age);
-console.log(branch);
+// console.log(name);
+// // console.log(age);
+// console.log(branch);
 
 
 let numbers1 = [10, 20, 30];
@@ -65,3 +65,48 @@ let updatedStudent = {
 };
 
 console.log(updatedStudent);
+
+
+// 14. Difference Between Destructuring and Spread
+// Destructuring	Spread
+// Extracts values	Expands values
+// Uses [] for arrays	Uses ...
+// Uses {} for objects	Uses ...
+// Helps access data	Helps copy and combine data
+
+let languages = ["HTML", "CSS", "JavaScript", "Python"];
+
+[first,second,third,]=languages;
+console.log(first);
+console.log(second);
+console.log(third);
+
+
+let cllg={
+    names:"fayaaz",
+    age:21,
+    college:"AGM",
+    branchs:"cse"
+};
+
+let {names,branchs} = cllg;
+console.log(names);
+console.log(branchs);
+
+let aa = [10, 20, 30];
+let bb = [40, 50, 60];
+
+console.log(Array(...aa,...bb));
+
+
+sal1={
+    namess:"fayaz",
+    ages:23,
+    salry:30000
+};
+let upodate={
+    ...sal1,
+    salry:214324
+};
+
+console.log(upodate);
