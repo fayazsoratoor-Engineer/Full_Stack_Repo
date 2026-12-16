@@ -20,3 +20,5 @@ let [first, second, ...remaining] = numbers;
 console.log(first);
 console.log(second);
 console.log(remaining);
+
+console.log("ma name is Fayaz");
